@@ -1,4 +1,4 @@
-<img width="444" height="332" alt="图片" src="https://github.com/user-attachments/assets/4901b896-1496-42af-9619-2c63446a2eb5" /># ChatGPT Plus怎么充值？2026 年国内开通步骤记录
+# ChatGPT Plus怎么充值？2026 年国内开通步骤记录
 
 把这次开 ChatGPT Plus 的步骤和要注意的地方写下来。
 
